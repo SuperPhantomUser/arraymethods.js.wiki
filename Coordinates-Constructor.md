@@ -1,6 +1,7 @@
 # Coordinates Constructor
 
 The Coordinates Constructor is an easy and helpful way to keep track of item coordinates. Sometimes there are a lot of items to keep track of and the Coordinates Constructor can help keep, change, and uniquely use the indexes and placements of those items.  
+If an argument is Coordinates Constructor coordinates (any), this is acceptable.
 
 ## Creation
 ```js
@@ -151,5 +152,28 @@ console.log(coords.increaseAll(2));
 ```js
 const coords = new Arrays.Coordinates(6, 5, 4);
 console.log(coords.increaseAll(2));
+// Returns: Coordinates { row: 8, column: 7, layer: 6 }
+```
+
+### IncreaseBy
+
+Use the `increaseBy` method to increase each coordinate by a different coordinate inside a Coordinates Constructor.
+
+**Arguments:**
+- coordinates (any)
+
+```js
+const coords = new Arrays.Coordinates(6, 5, 4);
+console.log(coords.increaseBy([1, 2, 3]));
+// Returns: Coordinates { row: 7, column: 7, layer: 7 }
+```
+```js
+const coords = new Arrays.Coordinates(6, 5, 4);
+console.log(coords.increaseBy({ row: 3, column: 2, layer: 1 }));
+// Returns: Coordinates { row: 9, column: 7, layer: 5 }
+```
+```js
+const coords = new Arrays.Coordinates(6, 5, 4);
+console.log(coords.increaseBy(new Arrays.Coordinates(2, 2, 2)));
 // Returns: Coordinates { row: 8, column: 7, layer: 6 }
 ```
