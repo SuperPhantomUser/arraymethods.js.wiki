@@ -16,7 +16,7 @@ const array = [
 	["a", "b", "c", "b"],
 	["e", "f", "b", "h"]
 ];
-console.log(Arrays.allLocalIndexesOf("b"));
+console.log(Arrays.allLocalIndexesOf(array, "b"));
 // Returns: [1, 3, 2]
 ```
 ```js
@@ -30,6 +30,6 @@ const array = [
 		["m", "a", "o", "p"]
 	]
 ];
-console.log(Arrays.allLocalIndexesOf("a"));
+console.log(Arrays.allLocalIndexesOf(array, "a"));
 // Returns: [0, 3, 1, 1]
 ```
