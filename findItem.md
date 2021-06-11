@@ -15,7 +15,7 @@ const array = [
 	["a", "b", "c", "d"],
 	["e", "f", "g", "h"]
 ];
-console.log(Arrays.findItem([1, 1]));
+console.log(Arrays.findItem(array, [1, 1]));
 // Returns: "f"
 ```
 ```js
@@ -23,7 +23,7 @@ const array = [
 	["a", "b", "c", "d"],
 	["e", "f", "g", "h"]
 ];
-console.log(Arrays.findItem(new Arrays.Coordinates(0, 3)));
+console.log(Arrays.findItem(array, new Arrays.Coordinates(0, 3)));
 // Returns: "d"
 ```
 ```js
@@ -37,6 +37,6 @@ const array = [
 		["m", "n", "o", "p"]
 	]
 ];
-console.log(Arrays.findItem({ row: 0, column: 1, layer: 0 }));
+console.log(Arrays.findItem(array, { row: 0, column: 1, layer: 0 }));
 // Returns: "e"
 ```
