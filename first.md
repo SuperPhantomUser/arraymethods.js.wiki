@@ -6,16 +6,17 @@ The `first` method returns an array of the first number of items.
 **Returns:** array
 
 **Arguments:**
+- array
 - number of items (optional)
 
 **Examples:**
 ```js
 const array = ["a", "b", "c", "d"];
-console.log(Arrays.first());
+console.log(Arrays.first(array));
 // Returns: ["a"]
 ```
 ```js
 const array = ["a", "b", "c", "d"];
-console.log(Arrays.first(3));
+console.log(Arrays.first(array, 3));
 // Returns: ["a", "b", "c"]
 ```
