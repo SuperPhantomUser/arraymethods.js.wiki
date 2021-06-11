@@ -232,3 +232,43 @@ const coords = new Arrays.Coordinates(4, 5, 7);
 console.log(coords.loseLayer());
 // Returns: Coordinates { row: 4, column: 5 }
 ```
+
+### ToArray
+
+Use the `toArray` method to convert the Coordinates Constructor into an Array Coordinates
+
+```js
+const coords = new Arrays.Coordinates(2);
+console.log(coords.toArray());
+// Returns: [2]
+```
+```js
+const coords = new Arrays.Coordinates(4, 5);
+console.log(coords.toArray());
+// Returns: [4, 5]
+```
+```js
+const coords = new Arrays.Coordinates(9, 6, 8);
+console.log(coords.toArray());
+// Returns: [9, 6, 8]
+```
+
+### ToObject
+
+Use the `toObject` method to convert the Coordinates Constructor into an Object Coordinates
+
+```js
+const coords = new Arrays.Coordinates(2);
+console.log(coords.toArray());
+// Returns: { row: 2 }
+```
+```js
+const coords = new Arrays.Coordinates(4, 5);
+console.log(coords.toArray());
+// Returns: { row: 4, column: 5 }
+```
+```js
+const coords = new Arrays.Coordinates(9, 6, 8);
+console.log(coords.toArray());
+// Returns: { row: 9, column: 6, layer: 8 }
+```
