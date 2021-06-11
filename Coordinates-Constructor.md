@@ -177,3 +177,58 @@ const coords = new Arrays.Coordinates(6, 5, 4);
 console.log(coords.increaseBy(new Arrays.Coordinates(2, 2, 2)));
 // Returns: Coordinates { row: 8, column: 7, layer: 6 }
 ```
+
+### ShiftLeft
+
+Use the `shiftLeft` method to move each coordinate left - the row is the column, the column is the layer, and the layer is the row.
+
+```js
+const coords = new Arrays.Coordinates(3, 5);
+console.log(coords.shiftLeft());
+// Returns: Coordinates { row: 5, column: 3 }
+```
+```js
+const coords = new Arrays.Coordinates(1, 3, 4);
+console.log(coords.shiftLeft());
+// Returns: Coordinates { row: 3, column: 4, layer: 1 }
+```
+
+### ShiftRight
+
+Use the `shiftRight` method to move each coordinate right - the row is the layer, the column is the row, and the layer is the column.
+
+```js
+const coords = new Arrays.Coordinates(3, 5);
+console.log(coords.shiftRight());
+// Returns: Coordinates { row: 5, column: 3 }
+```
+```js
+const coords = new Arrays.Coordinates(1, 3, 4);
+console.log(coords.shiftRight());
+// Returns: Coordinates { row: 4, column: 1, layer: 3 }
+```
+
+### LoseColumn
+
+Use the `loseColumn` method to delete the column of the Coordinates. If there's a layer, that will be deleted as well.
+
+```js
+const coords = new Arrays.Coordinates(1, 2);
+console.log(coords.loseColumn());
+// Returns: Coordinates { row: 1 }
+```
+```js
+const coords = new Arrays.Coordinates(3, 2, 1);
+console.log(coords.loseColumn());
+// Returns: Coordinates { row: 3 }
+```
+
+### LoseLayer
+
+Use the `loseLayer` method to delete the layer of the Coordinates.
+
+```js
+const coords = new Arrays.Coordinates(4, 5, 7);
+console.log(coords.loseLayer());
+// Returns: Coordinates { row: 4, column: 5 }
+```
